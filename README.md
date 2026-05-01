@@ -1,7 +1,7 @@
 # Therapist For Broken Code
 
 `Therapist For Broken Code` is a small Tkinter app that uses `pyjokes` to comfort programmers with random coding jokes and fake therapy responses.
-
+<img width="402" height="311" alt="image" src="https://github.com/user-attachments/assets/4a6c4948-5bef-4524-8a95-c61625dacc64" />
 ## What It Does
 
 - Shows a simple desktop interface built with Tkinter
